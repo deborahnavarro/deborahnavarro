@@ -8,7 +8,7 @@ One focus right now is the integration layer: the infrastructure that lets AI ag
 
 ## What I'm building
 
-**At Barndoor** — Shipping integrations end-to-end and keeping them running. I manage the end-to-end lifecycle for 60+ service connectors — from spec to production — and making sure they work across the core product.
+**At Barndoor** — Shipping integrations end-to-end and keeping them running. I manage the end-to-end lifecycle for 100+ service connectors — from spec to production — and making sure they work across the core product.
 
 - Integration lifecycle: spec → build → test → deploy → monitor, turning one-off work into repeatable processes.
 - Developer experience: marketplace presence, docs and the customer conversations and field work that keep it grounded in what the market needs. 
